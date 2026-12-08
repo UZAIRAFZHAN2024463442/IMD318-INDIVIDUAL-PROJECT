@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple personal website created for the IMD318 individual project.">
+  <title>Education | My Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">Zairs<span>Life</span></a>
+      <button class="menu-button" type="button" onclick="toggleMenu()" aria-label="Toggle navigation">Menu ☰</button>
+      <nav aria-label="Main navigation"><ul class="nav-links" id="navLinks"><li><a href="index.html" class="">Home</a></li>
+<li><a href="biodata.html" class="">Biodata</a></li>
+<li><a href="experience.html" class="">Experience</a></li>
+<li><a href="education.html" class="active">Education</a></li>
+<li><a href="family.html" class="">Family</a></li>
+<li><a href="gallery.html" class="">Gallery</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main">
+
+<h1 class="page-heading">Education Background</h1>
+<p class="lead">My academic journey and the institutions where I have gained knowledge and experience.</p>
+<section class="panel">
+  <div class="timeline">
+    <article class="timeline-item"><div class="date">2013-2019</div><h2>SJKC Sri Utama</h2><p>Ended my primary school there.</p></p></article>
+</a>
+    <article class="timeline-item"><div class="date">2020-2023</div><h2>Sekolah Menengah Sri Showme</h2><p>Great experience schoolling there with lots of great friends.</p></article>
+    <article class="timeline-item"><div class="date">2024-2026</div><h2>UiTM</h2><p>Start my new life journey there and participate in lots of events.</p></article>
+  </div>
+</section>
+<section class="section">
+  <h2 class="section-title">Academic information</h2>
+  <table><thead><tr><th>Level</th><th>Institution</th><th>Year</th></tr></thead><tbody><tr><td>Higher education</td><td>UiTM</td><td>Diploma</td></tr><tr><td>Secondary</td><td>Sekolah Menengah Sri Showme</td><td>SPM</td></tr><tr><td>Primary</td><td>Sekolah Kebangsaan Sri Utama</td><td>UPSR</td></tr></tbody></table>
+</section>
+
+<a href="#top">Back to Top</a>
+
+  </main>
+  <footer class="site-footer">
+    <p>© <span id="year"></span> 'UZAIR BIN MOHD | Zairslife</p>
+    <p class="small footer-note">Created for learning and educational purposes.</p>
+  </footer>
+
+  <script>
+    function openSchoolImage(event, imageId) {
+    event.preventDefault();
+
+    const popup = document.getElementById("schoolPopup");
+    const image = document.getElementById("popupImage");
+
+    const schoolImages = {
+        sjkcImage: "primary school.jpeg",
+        smkImage: "images/smk.jpg",
+        uitmImage: "images/uitm.jpg"
+    };
+
+    image.src = schoolImages[imageId];
+    popup.style.display = "flex";
+}
+
+function closeSchoolImage() {
+    document.getElementById("schoolPopup").style.display = "none";
+}
+  </script>
+</body>
+</html>

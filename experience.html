@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple personal website created for the IMD318 individual project.">
+  <title>Experience | My Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">Zairs<span>Life</span></a>
+      <button class="menu-button" type="button" onclick="toggleMenu()" aria-label="Toggle navigation">Menu ☰</button>
+      <nav aria-label="Main navigation"><ul class="nav-links" id="navLinks"><li><a href="index.html" class="">Home</a></li>
+<li><a href="biodata.html" class="">Biodata</a></li>
+<li><a href="experience.html" class="active">Experience</a></li>
+<li><a href="education.html" class="">Education</a></li>
+<li><a href="family.html" class="">Family</a></li>
+<li><a href="gallery.html" class="">Gallery</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main">
+
+
+<h1 class="page-heading">Experience</h1>
+<p class="lead">My overall experince</p>
+
+
+<p class="lead">
+    A collection of my memorable experiences, activities
+    and personal journeys.
+</p>
+
+<div class="experience-grid">
+
+    <div class="experience-card">
+        <img src="brass band 2.jpeg"
+             alt="Brass Band"
+             onclick="openVideo('band video.mp4')">
+
+        <p>
+            Being part of the brass band was a memorable
+            experience. I was a member of the euphonium
+            section, where I learned about teamwork,
+            discipline and musical performance.
+        </p>
+    </div>
+
+    <!-- Other experience cards -->
+
+</div>
+
+<!-- VIDEO POPUP OUTSIDE EXPERIENCE GRID -->
+
+<div id="videoPopup" class="video-popup">
+
+    <div class="video-container">
+
+        <span class="close-video" onclick="closeVideo()">&times;</span>
+
+        <video id="popupVideo" controls></video>
+
+    </div>
+
+</div>
+
+    <!-- EXPERIENCE 2 -->
+    <div class="experience-grid">
+
+    <div class="experience-card">
+        <img src="komander.jpeg"
+             alt="Brass Band"
+             onclick="openVideo('komander.mp4')">
+
+        <p>
+            My involvement in Komander Kesatria helped
+            me develop leadership, confidence,
+            responsibility and teamwork through
+            various activities.
+        </p>
+    </div>
+
+    <!-- Other experience cards -->
+
+</div>
+
+<!-- VIDEO POPUP OUTSIDE EXPERIENCE GRID -->
+
+<div id="videoPopup" class="video-popup">
+
+    <div class="video-container">
+
+        <span class="close-video" onclick="closeVideo()">&times;</span>
+
+        <video id="popupVideo" controls></video>
+
+    </div>
+
+</div>
+
+
+    <!-- EXPERIENCE 3 -->
+    <div class="experience-grid">
+
+    <div class="experience-card">
+        <img src="intern.jpeg"
+             alt="Brass Band"
+             onclick="openVideo('intern.mp4')">
+
+        <p>
+            I completed my internship at UniSZA,
+            where I gained valuable working experience
+            and learned more about the professional
+            working environment.
+        </p>
+    </div>
+
+    <!-- Other experience cards -->
+
+</div>
+
+<!-- VIDEO POPUP OUTSIDE EXPERIENCE GRID -->
+
+<div id="videoPopup" 
+
+    <div class="video-container">
+
+        <span class="close-video" onclick="closeVideo()">&times;</span>
+
+       
+
+    </div>
+
+</div>
+
+    
+     <!-- the modal for school image-->
+         <div id="schoolmodal" class="schoolPicture">
+            <!-- close button -->
+            <span class="close">&times;</span>
+            <!-- the image -->
+            <img class="school-content" id="img01">
+            <!-- caption variable -->
+            <div id="caption"></div>
+         </div>
+    </main>
+
+    <a href="#top">Back to Top</a>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> 'UZAIR BIN MOHD AFZHAN | Zairslife</p>
+    <p class="small footer-note">Created for learning and educational purposes.</p>
+  </footer>
+</body>
+</html>
+
+    <script>
+        // scrip to make school image appear when clicking on the logo
+        var modal = document.getElementById("schoolmodal");
+        var modalImg = document.getElementById("img01");
+        var captionText = document.getElementById("caption");
+
+        // funtion logo that sets logo.alt, and logo dataset for the picture
+        function openModal(logo) {
+            modal.style.display = "block";
+            modalImg.src = logo.dataset.full;
+            captionText.innerHTML = logo.alt;
+        }
+
+        // each school logo its own separate picture, this is hard
+        // this skbsp
+        document.getElementById("schoolImage1").onclick = function () {
+            openModal(this);
+        }
+        // this smkbsp
+        document.getElementById("schoolImage2").onclick = function () {
+            openModal(this);
+        }
+        // this uitm
+        document.getElementById("schoolImage3").onclick = function () {
+            openModal(this);
+        }
+
+
+        // x button on modal picture
+            document.getElementsByClassName("close")[0].onclick = function() {
+                modal.style.display = "none";
+        };
+       
+function openVideo(videoFile) {
+    const popup = document.getElementById("videoPopup");
+    const video = document.getElementById("popupVideo");
+
+    video.src = videoFile;
+    popup.style.display = "flex";
+    video.play();
+}
+
+function closeVideo() {
+    const popup = document.getElementById("videoPopup");
+    const video = document.getElementById("popupVideo");
+
+    video.pause();
+    video.src = "";
+    popup.style.display = "none";
+}
+</script>
+
+
+
+
+
+    
