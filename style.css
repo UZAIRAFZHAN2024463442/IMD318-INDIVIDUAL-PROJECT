@@ -258,13 +258,7 @@ tr:nth-child(even) td {
     background:#f4f8f8;
  }
 
-.clean-list li { 
-    margin:7px 0;
-    list-style-type: square;
- }
-.clean-list li::marker { 
-    color:var(--teal);
- }
+
 .gallery-grid { 
     display:grid; 
     grid-template-columns:repeat(3,1fr); 
@@ -294,7 +288,7 @@ tr:nth-child(even) td {
     border-radius:14px; 
     padding:18px; 
 }
-audio, video { 
+audio{ 
     display:block; 
     width:100%; 
     max-width:100%; 
@@ -316,6 +310,7 @@ audio, video {
     margin:4px;
  }
 .small { 
+    
     font-size:.88rem; c
     olor:var(--muted); 
 }
@@ -354,11 +349,6 @@ audio, video {
 img {
     width: 20%;
   }
-</style>
-</head>
-<body>
-
-<img src="url(uzair pic.jpeg)" alt="HTML5 Icon" width="128" height="128">
 
 /* SCHOOL NAMES */
 .school-link {
@@ -594,14 +584,29 @@ dd {
 
 /* LANGUAGES */
 
-.language-list {
-    margin: 0;
-    padding-left: 18px;
+.custom {
+    list-style: none;
+    padding-left: 0;
 }
 
-.language-list li {
-    margin-bottom: 5px;
+.custom li::before {
+    content: "★ ";
+    color: #388bff;
+    font-weight: bold;
 }
+
+.clean-list li { 
+    margin:7px 0;
+    list-style-type: square;
+ }
+.clean-list li::marker { 
+    color:var(--teal);
+ }
+
+ .list li { 
+     margin:7px 0;
+    color:var(--teal);
+ }
 
 /* RESPONSIVE LAYOUT */
 
@@ -911,4 +916,19 @@ dd {
 
 .notification-item small {
     color: gray;
+}
+
+.video-gallery {
+    width: 100%;
+    display: block;
+    text-align: center;
+}
+
+.video-gallery video {
+    display: block;
+    width: 70%;
+    max-width: 700px;
+    height: auto;
+    margin-left: auto !important;
+    margin-right: auto !important;
 }
